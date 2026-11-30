@@ -19,7 +19,9 @@ I am a First Class Cybersecurity graduate currently pursuing an MSc in Artificia
 
 My interests lie in applied artificial intelligence, machine learning, cybersecurity and the development of intelligent systems that address real-world challenges.
 
-I am currently developing my technical portfolio alongside my postgraduate studies and exploring opportunities for a professional placement beginning in September 2027.
+Alongside my postgraduate studies, I work as an AutoCAD Technician and Document Controller, developing professional experience in technical environments.
+
+I am currently seeking a professional placement beginning in September 2027.
 
 ## Education
 
@@ -28,7 +30,8 @@ MSc Artificial Intelligence with Professional Placement
 2026 – Present
 
 **De Montfort University**  
-BSc (Hons) Cybersecurity — First Class Honours
+BSc (Hons) Cybersecurity — First Class Honours  
+2025 Graduate
 
 ## Technical Skills
 
@@ -38,38 +41,65 @@ BSc (Hons) Cybersecurity — First Class Honours
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-722F37?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-722F37?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-722F37?style=for-the-badge&logo=git&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-722F37?style=for-the-badge&logo=flask&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-722F37?style=for-the-badge)
+![NLTK](https://img.shields.io/badge/NLTK-722F37?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-722F37?style=for-the-badge)
 
-## Selected Projects
+## Project Portfolio
 
-| Project | Area | Status |
+### Artificial Intelligence & Machine Learning
+
+| Project | Description | Status |
 |---|---|---|
-| AI-Powered Spam Detection System | NLP & Cybersecurity | Completed |
-| Honeybee Survival Prediction | Machine Learning | Coursework |
-| Hotel Analytics Dashboard | Data Visualisation | Completed |
-| Malware Analysis & Investigation | Cybersecurity | Completed |
-| Early Sepsis Prediction | Healthcare & Machine Learning | In Progress |
-| Rare Atlas | Independent AI Development | In Development |
+| AI-Powered SMS Spam Detection | NLP, comparative machine learning, Flask API and desktop application. | Completed academic project |
+| Honeybee Colony Survival Prediction | Supervised and unsupervised learning, group-aware validation and predictive modelling. | Completed academic project |
+| Early Prediction of Sepsis | Investigating early sepsis prediction using clinical time-series data. | Research and planning |
 
-## Currently Developing — Rare Atlas
+### Data Analytics & Visualisation
 
-Rare Atlas is an independent technology project designed to improve the accessibility and understanding of rare and complex diseases.
+| Project | Description | Status |
+|---|---|---|
+| European Hotel Analytics Dashboard | Collaborative Power BI project analysing over 515,000 hotel reviews. | Completed academic project |
+| Data Visualisation Critical Evaluation | Dashboard evaluation and research into interactive and immersive visualisation. | Completed academic work |
 
-The proposed platform combines:
+### Cybersecurity
+
+| Project | Description | Status |
+|---|---|---|
+| Malware Analysis and Investigation | Static and dynamic analysis, reverse engineering and digital investigation. | Completed academic project |
+| Industrial Cryptography | Encryption, cryptanalysis, authentication and protocol security. | Completed academic project |
+
+### Independent Development
+
+**Rare Atlas**
+
+An independent healthcare technology project exploring how AI and interactive visualisation could improve the accessibility and understanding of rare and complex diseases.
+
+Proposed features include:
 
 - AI-assisted medical report explanations
-- Interactive anatomical disease visualisations
-- Portable digital medical passports
-- Symptom and flare-up tracking
+- Interactive anatomical disease maps
+- Digital medical passports
+- Symptom and flare tracking
 - Personal health data visualisation
+- Appointment preparation tools
+
+**Current stage:** Concept development and project planning.
 
 ## Areas of Interest
 
-- Artificial Intelligence
-- Applied Machine Learning
+- Applied Artificial Intelligence
+- Machine Learning Engineering
 - Natural Language Processing
-- Healthcare Technology
+- Healthcare AI and Digital Health
 - Cybersecurity
 - Data Analytics and Visualisation
+- Responsible and Explainable AI
+
+## Portfolio Availability
+
+Project repositories are currently undergoing technical review and preparation for publication. Selected projects will be made publicly available following testing and confirmation of publication permissions.
 
 ---
 
